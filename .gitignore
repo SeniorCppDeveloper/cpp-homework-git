@@ -1,0 +1,4 @@
+build*/
+bin_check/
+.vscode/
+*.exe
